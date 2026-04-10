@@ -1,0 +1,158 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+header{
+    background: linear-gradient(90deg, #0f2027, #203a43, #2c5364);
+    color:white;
+    display:flex;
+    align-items:center;
+    padding:20px 40px;
+}
+
+header img{
+    width:90px;
+    margin-right:20px;
+}
+
+header h1{
+    font-size:28px;
+    letter-spacing:2px;
+}
+nav{
+    background:#111;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    justify-content:center;
+}
+
+nav ul li{
+    margin:0 20px;
+}
+
+nav ul li a{
+    display:block;
+    padding:15px;
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#00c6ff;
+    transform:scale(1.1);
+}
+.contenido{
+    padding:40px;
+    text-align:center;
+}
+
+.contenido h2{
+    margin-bottom:20px;
+    font-size:30px;
+    color:#203a43;
+}
+
+.contenido p{
+    max-width:800px;
+    margin:auto;
+    line-height:1.6;
+    font-size:18px;
+}
+.slider{
+    width:80%;
+    margin:40px auto;
+    overflow:hidden;
+    border-radius:15px;
+    box-shadow:0 10px 20px rgba(0,0,0,0.3);
+}
+
+.slides{
+    display:flex;
+    width:70%;
+    animation:slide 12s infinite;
+}
+
+.slides img{
+    width:100%;
+}
+
+@keyframes slide{
+    0%{margin-left:0;}
+    33%{margin-left:-100%;}
+    66%{margin-left:-200%;}
+    100%{margin-left:0;}
+}
+.contenedor-cards{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:30px;
+    margin-top:40px;
+}
+
+.card{
+    width:250px;
+    height:300px;
+    background:white;
+    border-radius:15px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.2);
+    display:flex;
+    flex-direction:column;
+    justify-content:flex-end;
+    align-items:center;
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.perfil{
+    width:100%;
+    height:75%;
+    background:linear-gradient(135deg,#dfe9f3,#ffffff);
+    border-top-left-radius:15px;
+    border-top-right-radius:15px;
+}
+
+.card h4{
+    padding:15px;
+    background:#203a43;
+    color:white;
+    width:100%;
+    text-align:center;
+    border-bottom-left-radius:15px;
+    border-bottom-right-radius:15px;
+}
+footer{
+    margin-top:60px;
+    background:linear-gradient(90deg,#000428,#004e92);
+    color:white;
+    padding:50px 20px;
+    text-align:center;
+}
+
+footer h3{
+    font-size:26px;
+    margin-bottom:10px;
+}
+
+footer p{
+    font-size:18px;
+    margin:5px 0;
+}
+
+footer .firma{
+    margin-top:20px;
+    font-size:22px;
+    font-weight:bold;
+    letter-spacing:2px;
+    color:#00c6ff;
+}

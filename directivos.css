@@ -1,0 +1,105 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+header {
+    background-color: #0d3b66;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 15px;
+}
+
+header img {
+    width: 60px;
+    margin-right: 15px;
+}
+
+header h1 {
+    font-size: 22px;
+}
+
+nav {
+    background-color: #1d3557;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+}
+
+nav ul li {
+    margin: 0 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    padding: 15px 0;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #ffd166;
+}
+
+.directivos-container {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.directivos-container h2 {
+    margin-bottom: 30px;
+    color: #0d3b66;
+}
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    max-width: 1000px;
+    margin: auto;
+}
+.card {
+    background-color: #f1f1f1;
+    border-radius: 10px;
+    padding: 30px 15px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 180px;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+.card .perfil {
+    flex-grow: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #555;
+    font-size: 14px;
+}
+.card .nombre {
+    margin-top: 15px;
+    font-weight: bold;
+    color: #0d3b66;
+    border-top: 1px solid #ccc;
+    padding-top: 10px;
+}
+footer {
+    background-color: #0d3b66;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
+   

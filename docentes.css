@@ -1,0 +1,106 @@
+
+header {
+    background-color: #0d3b66;
+    padding: 15px 0;
+    color: white;
+}
+
+.logo-titulo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.logo-titulo img {
+    width: 60px;
+    margin-right: 15px;
+}
+
+.logo-titulo h1 {
+    font-size: 22px;
+}
+
+nav {
+    background-color: #1d3557;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+}
+
+nav ul li {
+    margin: 0 25px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    padding: 15px 0;
+    display: inline-block;
+    transition: 0.3s;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    color: #ffd166;
+}
+
+.docentes-container {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.docentes-container h2 {
+    margin-bottom: 35px;
+    color: #0d3b66;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.card {
+    background-color: #f4f4f4;
+    border-radius: 10px;
+    padding: 25px 15px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    height: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.perfil {
+    font-size: 14px;
+    color: #555;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-grow: 1;
+}
+
+.nombre {
+    font-weight: bold;
+    color: #0d3b66;
+    border-top: 1px solid #ccc;
+    padding-top: 10px;
+}
+
+footer {
+    background-color: #0d3b66;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
